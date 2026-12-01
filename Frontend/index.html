@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#FFE8F3" />
+    <title>Besties?</title>
+    <meta
+      name="description"
+      content="Create quiz and find out how well your friends know you"
+    />
+
+    <!--
+      Open Graph & Social Link Preview Placeholder Tags
+      NOTE FOR BACKEND: Social platforms and chat apps (WhatsApp, iMessage, Discord, Slack)
+      fetch HTML without executing JavaScript. These static tags serve as the default
+      fallback preview; later, the FastAPI backend should intercept shared quiz URLs
+      (e.g., /q/:code) and dynamically serve quiz-specific og:title / og:description / og:image.
+    -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Besties?" />
+    <meta property="og:title" content="Besties?" />
+    <meta
+      property="og:description"
+      content="Create quiz and find out how well your friends know you"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Besties?" />
+    <meta
+      name="twitter:description"
+      content="Create quiz and find out how well your friends know you"
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
