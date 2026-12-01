@@ -232,3 +232,6 @@ uploads/
 # editor files
 .vscode/
 .idea/
+
+# node dependencies
+node_modules/
